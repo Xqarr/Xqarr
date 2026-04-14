@@ -12,9 +12,6 @@
 
   ---
 
-  <a href="mailto:asafguner34@gmail.com">
-    <img src="https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
   <a href="https://www.turkhackteam.org/uye/xqarr.1030422/">
     <img src="https://img.shields.io/badge/TurkHackTeam-BD0000?style=for-the-badge&logo=security&logoColor=white" />
   </a>
