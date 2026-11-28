@@ -12,9 +12,6 @@
 
   ---
 
-  <a href="https://www.turkhackteam.org/uye/xqarr.1030422/">
-    <img src="https://img.shields.io/badge/TurkHackTeam-BD0000?style=for-the-badge&logo=security&logoColor=white" />
-  </a>
 
   <br><br>
 
